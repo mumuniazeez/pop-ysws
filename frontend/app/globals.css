@@ -19,3 +19,11 @@ body {
   color: var(--foreground);
   font-family: Inter, sans-serif;
 }
+
+
+.how-it-works-section{
+  background-image: url("/lego-layout.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
