@@ -27,3 +27,22 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
 }
+
+@keyframes tracingDashFlow {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.tracing-dash-flow {
+  animation: tracingDashFlow 1.8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tracing-dash-flow {
+    animation: none;
+  }
+}

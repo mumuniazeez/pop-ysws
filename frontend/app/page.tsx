@@ -1,12 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
+import { HowItWorksSteps } from "@/components/HowItWorksSteps";
+import Faqs from "@/components/Faqs";
 
 export default function Home() {
   return (
     <main>
       <section className="flex items-center justify-between px-30 py-30 relative">
         <div className="space-y-5">
-          <Image src={"/pop-logo.png"} alt="Logo" width={500} height={500} />
+          <Image src={"/pop-logo.svg"} alt="Logo" width={500} height={500} />
           <div>
             <h1 className="text-5xl font-fredoka font-bold">
               Build a pop culture project
@@ -17,12 +19,12 @@ export default function Home() {
             </h1>
           </div>
           <div className="flex items-center gap-3">
-            <button className="flex flex-none text-black font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0]">
+            <button className="flex flex-none cursor-pointer text-black font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
               Join the waitlist
             </button>
             <Link
               href={"#"}
-              className="font-fredoka font-bold text-3xl underline"
+              className="font-fredoka font-bold text-3xl transition-all underline hover:decoration-wavy underline-offset-9"
             >
               Join #pop on Slack
             </Link>
@@ -30,10 +32,11 @@ export default function Home() {
         </div>
         <div className="z-90">
           <Image
-            src={"/funko-pops.png"}
+            src={"/funko-pops.svg"}
             alt="effect-bg"
             width={700}
             height={50}
+            loading="eager"
           />
         </div>
         <div className="absolute right-0 top-0">
@@ -46,10 +49,19 @@ export default function Home() {
           />
         </div>
       </section>
-      <section className="how-it-works-section py-10">
-        <h1 className="text-5xl font-fredoka font-bold text-center">
+      <section className="how-it-works-sectin py-10">
+        <h1 className="text-6xl font-fredoka font-bold text-center mb-10">
           How It Works
         </h1>
+
+        <HowItWorksSteps />
+      </section>
+      <section className="how-it-works-sectin py-10">
+        <h1 className="text-6xl font-fredoka font-bold text-center mb-10">
+          Frequently Asked Questions
+        </h1>
+
+        <Faqs />
       </section>
     </main>
   );
