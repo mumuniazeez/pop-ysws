@@ -2,7 +2,7 @@
 
 :root {
   --background: #2ec4f1;
-  --secondary: #FF4F9A;
+  --secondary: #ff4f9a;
   --foreground: #fff;
 }
 
@@ -20,10 +20,15 @@ body {
   font-family: Inter, sans-serif;
 }
 
-
-.how-it-works-section{
+.how-it-works-section {
   background-image: url("/lego-layout.png");
   background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.footer {
+  background-image: url("/effect-bg-2.svg");
   background-size: cover;
   background-repeat: no-repeat;
 }
