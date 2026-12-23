@@ -20,11 +20,14 @@ export default function Home() {
               </h1>
             </div>
             <div className="flex items-center gap-3">
-              <button className="flex flex-none cursor-pointer text-black font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
-                Join the waitlist
-              </button>
+              <Link href={"#"} target="_blank">
+                <button className="flex flex-none cursor-pointer text-black font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
+                  Join the waitlist
+                </button>
+              </Link>
               <Link
                 href={"#"}
+                target="_blank"
                 className="font-fredoka font-bold text-3xl transition-all underline hover:decoration-wavy underline-offset-9"
               >
                 Join #pop on Slack
