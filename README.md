@@ -3,6 +3,15 @@
 Pop is a YSWS where you build website, apps or game based on pop culture or fandom and you get Lego and Funko Pops in return.
 This repo contains the code for the Site.
 
+## What it was built with
+
+Frontend:
+- NextJS
+- TailwindCSS
+
+Backend:
+- NestJs
+
 ## How to run it locally
 
 This project is a monorepo, and both the frontend and backend code exist in this project.
@@ -20,6 +29,10 @@ pnpm dev
 ```
 
 This command starts both the frontend and the backend server at the same time.
+
+## AI Usages
+
+AI was  used only to implement the track animation in the How it works section on the landing page.
 
 ## Contributing
 
