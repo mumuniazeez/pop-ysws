@@ -7,8 +7,8 @@ export default function Home() {
   return (
     <div>
       <main>
-        <section className="flex items-center justify-between px-30 py-30 relative">
-          <div className="space-y-5">
+        <section className="md:flex items-center justify-between px-10 py-10 gap-y-20 md:px-30 md:py-30 relative">
+          <div className="space-y-5 z-300">
             <Image src={"/pop-logo.svg"} alt="Logo" width={500} height={500} />
             <div>
               <h1 className="text-5xl font-fredoka font-bold">
@@ -19,9 +19,9 @@ export default function Home() {
                 </span>
               </h1>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center flex-wrap gap-3">
               <Link href={"#"} target="_blank">
-                <button className="flex flex-none cursor-pointer text-black font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
+                <button className="flex flex-none cursor-pointer text-white font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
                   Join the waitlist
                 </button>
               </Link>
@@ -33,22 +33,49 @@ export default function Home() {
                 Join #pop on Slack
               </Link>
             </div>
+            <p>
+              By{" "}
+              <Link
+                href={"#"}
+                target="_blank"
+                className="transition-all underline hover:decoration-wavy underline-offset-3"
+              >
+                @Clutch
+              </Link>{" "}
+              and{" "}
+              <Link
+                href={"#"}
+                target="_blank"
+                className="transition-all underline hover:decoration-wavy underline-offset-3"
+              >
+                @AzCodes
+              </Link>{" "}
+              for{" "}
+              <Link
+                href={"https://hackclub.com"}
+                target="_blank"
+                className="transition-all underline hover:decoration-wavy underline-offset-3"
+              >
+                Hack Club
+              </Link>
+            </p>
           </div>
           <div className="z-90">
             <Image
-              src={"/funko-pops.svg"}
+              src={"/funko-pops.png"}
               alt="effect-bg"
               width={700}
               height={50}
               loading="eager"
             />
           </div>
-          <div className="absolute right-0 top-0">
+          <div className="absolute right-0 top-0 hidden md:block">
             <Image
               src={"/effect-bg-1.svg"}
               alt="effect-bg"
               width={1000}
               height={50}
+              className="w-auto h-auto"
               draggable="false"
             />
           </div>
@@ -67,6 +94,17 @@ export default function Home() {
 
           <Faqs />
         </section>
+
+        <section className="py-10 flex flex-col justify-center items-center gap-10">
+          <h1 className="text-6xl font-bold font-fredoka text-center">
+            What are you waiting for?
+          </h1>
+          <Link href={"#"} target="_blank">
+            <button className="flex flex-none cursor-pointer text-white font-bold items-center justify-center gap-2 rounded-full border-[3px] border-black bg-secondary px-5.5 py-3.5 shadow-[5px_5px_0px_#6B3FA0] transition-all duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-[#FF6BAE] hover:shadow-[8px_8px_0px_#6B3FA0] active:translate-x-0.75 active:translate-y-0.75 active:shadow-[2px_2px_0px_#6B3FA0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
+              Join the waitlist
+            </button>
+          </Link>
+        </section>
       </main>
       <Image
         src={"/effect-bg-2.svg"}
@@ -76,7 +114,7 @@ export default function Home() {
         className="w-full"
       />
       <footer className="bg-secondary py-10 flex justify-center">
-        <div className="w-[80%] flex items-center justify-between">
+        <div className="w-[80%] flex items-center justify-between flex-wrap gap-5">
           <Link
             href={"https://hackclub.com"}
             target="_blank"
@@ -103,7 +141,7 @@ export default function Home() {
             target="_blank"
             className="font-fredoka font-bold text-3xl transition-all underline hover:decoration-wavy underline-offset-9"
           >
-            Fulfillment bounty
+            Fulfillment Bounty
           </Link>
         </div>
       </footer>

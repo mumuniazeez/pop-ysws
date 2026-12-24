@@ -11,7 +11,7 @@ export type Faq = {
 export default function FaqAccordion({ faq }: { faq: Faq }) {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <div className="rounded-[64px] bg-[#F5F3F8] shadow-[inset_0px_4px_4px_rgba(0,0,0,0.25)] p-10 text-black max-w-100 space-y-2 h-fit">
+    <div className="rounded-[64px] bg-[#F5F3F8] shadow-[inset_0px_4px_4px_rgba(0,0,0,0.25)] p-10 text-black md:max-w-100 w-full space-y-2 h-fit">
       <button
         type="button"
         aria-expanded={isOpen}
